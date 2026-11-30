@@ -11892,10 +11892,10 @@
     </edge>
     <edge source="42456598" target="10166509651" id="0">
       <data key="d9">[1115153280, 671208357]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">3</data>
       <data key="d18">25 mph</data>
-      <data key="d12">['East 58th Street', 'Park Avenue']</data>
+      <data key="d12">['Park Avenue', 'East 58th Street']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">25.19242580578488</data>
@@ -12200,7 +12200,7 @@
     </edge>
     <edge source="1289222429" target="1289222440" id="0">
       <data key="d9">[703372850, 703372851, 1041716957]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">18.620836367632183</data>
@@ -12218,7 +12218,7 @@
     </edge>
     <edge source="1289222435" target="10173679651" id="0">
       <data key="d9">[1454930232, 901619660, 901619662]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">19.699763312466565</data>
@@ -12227,7 +12227,7 @@
     </edge>
     <edge source="1289222435" target="14362496010" id="0">
       <data key="d9">[113722982, 1041716954, 1041716955, 1041716958, 1041716959]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">26.014061446275313</data>
@@ -12281,7 +12281,7 @@
     </edge>
     <edge source="1289222440" target="1289222429" id="0">
       <data key="d9">[703372850, 703372851, 1041716957]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">18.620836367632183</data>
@@ -12361,7 +12361,7 @@
     </edge>
     <edge source="1291420903" target="10165986972" id="0">
       <data key="d9">[113944512, 380995250, 380995050]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -12572,7 +12572,7 @@
     </edge>
     <edge source="2165157811" target="10170668456" id="0">
       <data key="d9">[380995049, 805577852, 113944509, 113944510]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d12">Northeast Passage</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
@@ -13168,7 +13168,7 @@
     </edge>
     <edge source="3826721147" target="6593122256" id="0">
       <data key="d9">[702073712, 1041716956]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">6.64571718225702</data>
@@ -13193,7 +13193,7 @@
     </edge>
     <edge source="3830888624" target="3830888626" id="0">
       <data key="d9">[379760515, 379760516]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">16.039544664101097</data>
@@ -13842,7 +13842,7 @@
     <edge source="3977886253" target="3977886857" id="0">
       <data key="d9">[420906752, 420906750]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['2', '5']</data>
+      <data key="d11">['5', '2']</data>
       <data key="d18">25 mph</data>
       <data key="d12">Madison Avenue</data>
       <data key="d13">False</data>
@@ -13910,7 +13910,7 @@
     <edge source="3977886857" target="11294629839" id="0">
       <data key="d9">[420906752, 421850830]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['2', '5']</data>
+      <data key="d11">['5', '2']</data>
       <data key="d18">25 mph</data>
       <data key="d12">Madison Avenue</data>
       <data key="d13">False</data>
@@ -13922,7 +13922,7 @@
     <edge source="3977886857" target="3977886253" id="0">
       <data key="d9">[420906752, 420906750]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['2', '5']</data>
+      <data key="d11">['5', '2']</data>
       <data key="d18">25 mph</data>
       <data key="d12">Madison Avenue</data>
       <data key="d13">False</data>
@@ -14886,7 +14886,7 @@
     </edge>
     <edge source="4676427158" target="4676428182" id="0">
       <data key="d9">[473560449, 473560450, 473560453, 473560454, 473560455]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">25.26363815001546</data>
@@ -14912,7 +14912,7 @@
     </edge>
     <edge source="4676427159" target="4676428182" id="0">
       <data key="d9">[473560448, 473560450, 473560451, 473560452, 473560456]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">25.244666930381882</data>
@@ -14938,7 +14938,7 @@
     </edge>
     <edge source="4676427160" target="4676428141" id="0">
       <data key="d9">[473560427, 473560428, 473560433, 473560434, 473560441]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">25.34855492999128</data>
@@ -14964,7 +14964,7 @@
     </edge>
     <edge source="4676427161" target="4676428141" id="0">
       <data key="d9">[473560432, 473560435, 473560436, 473560437, 473560441]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">25.464028533339157</data>
@@ -15038,7 +15038,7 @@
     </edge>
     <edge source="4676427180" target="4676427188" id="0">
       <data key="d9">[473560298, 473560294]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">17.098106089096106</data>
@@ -15048,7 +15048,7 @@
     </edge>
     <edge source="4676427180" target="4676427185" id="0">
       <data key="d9">[473560294, 473560295]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">17.129556356910243</data>
@@ -15106,7 +15106,7 @@
     </edge>
     <edge source="4676427278" target="4676427187" id="0">
       <data key="d9">[473560368, 473560297]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">14.053548879562328</data>
@@ -15116,7 +15116,7 @@
     </edge>
     <edge source="4676427278" target="4676427186" id="0">
       <data key="d9">[473560368, 473560296]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">14.051465278444766</data>
@@ -15126,7 +15126,7 @@
     </edge>
     <edge source="4676428141" target="11507273137" id="0">
       <data key="d9">[473560424, 1238738085, 380991637, 473560423]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">35.59752603107019</data>
@@ -15136,7 +15136,7 @@
     </edge>
     <edge source="4676428141" target="4676427160" id="0">
       <data key="d9">[473560427, 473560428, 473560433, 473560434, 473560441]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">25.348554929991288</data>
@@ -15146,7 +15146,7 @@
     </edge>
     <edge source="4676428141" target="4676427161" id="0">
       <data key="d9">[473560432, 473560435, 473560436, 473560437, 473560441]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">25.464028533339153</data>
@@ -15165,7 +15165,7 @@
     </edge>
     <edge source="4676428182" target="4676428176" id="0">
       <data key="d9">[473560445, 473560446]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">6.150237177733035</data>
@@ -15174,7 +15174,7 @@
     </edge>
     <edge source="4676428182" target="4676427159" id="0">
       <data key="d9">[473560448, 473560450, 473560451, 473560452, 473560456]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">25.244666930381882</data>
@@ -15184,7 +15184,7 @@
     </edge>
     <edge source="4676428182" target="4676427158" id="0">
       <data key="d9">[473560449, 473560450, 473560453, 473560454, 473560455]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">25.26363815001546</data>
@@ -15404,7 +15404,7 @@
     <edge source="4997760679" target="7573557745" id="0">
       <data key="d9">[510806200, 810082508]</data>
       <data key="d10">['steps', 'footway']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">20.304642455803986</data>
@@ -15415,7 +15415,7 @@
       <data key="d9">[510806201, 810082507]</data>
       <data key="d19">yes</data>
       <data key="d10">['steps', 'footway']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">17.974123948853183</data>
@@ -15426,7 +15426,7 @@
       <data key="d9">[510806202, 810082506]</data>
       <data key="d19">yes</data>
       <data key="d10">['steps', 'footway']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">17.878892788014166</data>
@@ -16017,8 +16017,8 @@
     </edge>
     <edge source="5851709102" target="7903850300" id="0">
       <data key="d9">[46334593, 1043336433]</data>
-      <data key="d10">['secondary', 'unclassified']</data>
-      <data key="d11">['2', '4']</data>
+      <data key="d10">['unclassified', 'secondary']</data>
+      <data key="d11">['4', '2']</data>
       <data key="d12">West 41st Street</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -16650,7 +16650,7 @@
     </edge>
     <edge source="6593520161" target="10169532645" id="0">
       <data key="d9">[1248950797, 901619668, 901619669]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">21.625962750024453</data>
@@ -16659,7 +16659,7 @@
     </edge>
     <edge source="6593520162" target="1289222399" id="0">
       <data key="d9">[901619666, 113722989]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">5.554602498454121</data>
@@ -16694,7 +16694,7 @@
     </edge>
     <edge source="6593520163" target="13342733048" id="0">
       <data key="d9">[1041716960, 901619654, 113722982, 901619656, 901619657, 901619655]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">42.38662971973052</data>
@@ -18962,7 +18962,7 @@
     </edge>
     <edge source="6814933408" target="11066102535" id="0">
       <data key="d9">[727185225, 727185226, 727185227]</data>
-      <data key="d10">['footway', 'corridor']</data>
+      <data key="d10">['corridor', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">25.776939964240917</data>
@@ -18995,7 +18995,7 @@
     </edge>
     <edge source="6814933412" target="11299027253" id="0">
       <data key="d9">[727185229, 727185230, 727185231]</data>
-      <data key="d10">['footway', 'corridor']</data>
+      <data key="d10">['corridor', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">27.541422032813013</data>
@@ -19088,8 +19088,8 @@
     </edge>
     <edge source="7534031004" target="7534031007" id="0">
       <data key="d9">[805577850, 805577846, 805577847]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">19.14179596836621</data>
@@ -19120,8 +19120,8 @@
     </edge>
     <edge source="7534031007" target="7534031004" id="0">
       <data key="d9">[805577850, 805577846, 805577847]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">19.14179596836621</data>
@@ -19151,8 +19151,8 @@
     </edge>
     <edge source="7534031008" target="7534031011" id="0">
       <data key="d9">[805577848, 805577849, 805577851]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">16.10158740017965</data>
@@ -19183,8 +19183,8 @@
     </edge>
     <edge source="7534031011" target="7534031008" id="0">
       <data key="d9">[805577848, 805577849, 805577851]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">16.10158740017965</data>
@@ -19248,8 +19248,8 @@
     </edge>
     <edge source="7573557745" target="4997760679" id="0">
       <data key="d9">[510806200, 810082508]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">20.304642455803986</data>
@@ -19258,8 +19258,8 @@
     </edge>
     <edge source="7573557745" target="4997760681" id="0">
       <data key="d9">[510806201, 810082507]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">17.974123948853183</data>
@@ -19288,8 +19288,8 @@
     </edge>
     <edge source="7573557746" target="4997760683" id="0">
       <data key="d9">[810082506, 510806202]</data>
-      <data key="d10">['footway', 'steps']</data>
-      <data key="d20">['yes', 'building_passage']</data>
+      <data key="d10">['steps', 'footway']</data>
+      <data key="d20">['building_passage', 'yes']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">17.878892788014166</data>
@@ -19368,7 +19368,7 @@
     </edge>
     <edge source="7573557752" target="7573557756" id="0">
       <data key="d9">[810082512, 1113117275]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">9.481796220284089</data>
@@ -19509,7 +19509,7 @@
     </edge>
     <edge source="7581386278" target="5020832187" id="0">
       <data key="d9">[810882968, 513706078]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">14.66792992736582</data>
@@ -19609,7 +19609,7 @@
     </edge>
     <edge source="7597291077" target="10075114643" id="0">
       <data key="d9">[813330105, 1237123116, 1237123117]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">11.484691471781538</data>
@@ -20586,9 +20586,9 @@
     </edge>
     <edge source="7903850295" target="7903850297" id="0">
       <data key="d9">[847002232, 525729010]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">['5', '3']</data>
-      <data key="d12">['9th Avenue', 'West 40th Street']</data>
+      <data key="d12">['West 40th Street', '9th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">19.619596800131195</data>
@@ -20613,9 +20613,9 @@
     </edge>
     <edge source="7903850297" target="7903850295" id="0">
       <data key="d9">[847002232, 525729010]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">['5', '3']</data>
-      <data key="d12">['9th Avenue', 'West 40th Street']</data>
+      <data key="d12">['West 40th Street', '9th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">19.619596800131195</data>
@@ -20650,8 +20650,8 @@
     </edge>
     <edge source="7903850300" target="5851709102" id="0">
       <data key="d9">[1043336433, 46334593]</data>
-      <data key="d10">['secondary', 'unclassified']</data>
-      <data key="d11">['2', '4']</data>
+      <data key="d10">['unclassified', 'secondary']</data>
+      <data key="d11">['4', '2']</data>
       <data key="d12">West 41st Street</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -21669,7 +21669,7 @@
     <edge source="8288270375" target="10168381345" id="0">
       <data key="d9">[1040888764, 505317783]</data>
       <data key="d10">residential</data>
-      <data key="d11">['2', '1']</data>
+      <data key="d11">['1', '2']</data>
       <data key="d12">West 39th Street</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -21828,9 +21828,9 @@
     </edge>
     <edge source="8288270384" target="8288270386" id="0">
       <data key="d9">[1051734605, 1135614654]</data>
-      <data key="d10">['primary', 'residential']</data>
-      <data key="d11">['2', '5']</data>
-      <data key="d12">['9th Avenue', 'West 38th Street']</data>
+      <data key="d10">['residential', 'primary']</data>
+      <data key="d11">['5', '2']</data>
+      <data key="d12">['West 38th Street', '9th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">21.95438229114166</data>
@@ -21876,9 +21876,9 @@
     </edge>
     <edge source="8288270386" target="8288270384" id="0">
       <data key="d9">[1051734605, 1135614654]</data>
-      <data key="d10">['primary', 'residential']</data>
-      <data key="d11">['2', '5']</data>
-      <data key="d12">['9th Avenue', 'West 38th Street']</data>
+      <data key="d10">['residential', 'primary']</data>
+      <data key="d11">['5', '2']</data>
+      <data key="d12">['West 38th Street', '9th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">21.95438229114166</data>
@@ -25705,7 +25705,7 @@
     </edge>
     <edge source="9140903899" target="9140903900" id="1">
       <data key="d9">[544549058, 710571388, 710571389]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">2</data>
       <data key="d18">25 mph</data>
       <data key="d12">['3rd Avenue', 'East 56th Street']</data>
@@ -25746,7 +25746,7 @@
     </edge>
     <edge source="9140903900" target="9140903899" id="1">
       <data key="d9">[544549058, 710571388, 710571389]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">2</data>
       <data key="d18">25 mph</data>
       <data key="d12">['3rd Avenue', 'East 56th Street']</data>
@@ -26605,7 +26605,7 @@
     </edge>
     <edge source="9421121488" target="1272674972" id="0">
       <data key="d9">[1021481752, 1021481753]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">9.850605991891616</data>
@@ -26648,7 +26648,7 @@
     </edge>
     <edge source="9421123752" target="5235722802" id="0">
       <data key="d9">[1021481764, 541448646]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">16.454872854669432</data>
@@ -26747,7 +26747,7 @@
     </edge>
     <edge source="9535571843" target="9535571871" id="0">
       <data key="d9">[1035187232, 1035187230, 1035187231]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -27021,7 +27021,7 @@
     </edge>
     <edge source="9535571858" target="9535571864" id="0">
       <data key="d9">[1035187244, 1035187245]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -27182,7 +27182,7 @@
     </edge>
     <edge source="9535571871" target="9535571843" id="0">
       <data key="d9">[1035187232, 1035187230, 1035187231]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -27686,8 +27686,8 @@
     </edge>
     <edge source="9538820166" target="9538820168" id="0">
       <data key="d9">[125479721, 542258060]</data>
-      <data key="d10">['residential', 'secondary']</data>
-      <data key="d12">['8th Avenue', 'West 40th Street']</data>
+      <data key="d10">['secondary', 'residential']</data>
+      <data key="d12">['West 40th Street', '8th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">20.23752873896354</data>
@@ -27723,9 +27723,9 @@
     </edge>
     <edge source="9538820168" target="9538820166" id="0">
       <data key="d9">[125479721, 542258060]</data>
-      <data key="d10">['residential', 'secondary']</data>
+      <data key="d10">['secondary', 'residential']</data>
       <data key="d11">4</data>
-      <data key="d12">['8th Avenue', 'West 40th Street']</data>
+      <data key="d12">['West 40th Street', '8th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">20.23752873896354</data>
@@ -29649,7 +29649,7 @@
     </edge>
     <edge source="10075114643" target="7597291077" id="0">
       <data key="d9">[813330105, 1237123116, 1237123117]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">11.484691471781538</data>
@@ -31779,7 +31779,7 @@
       <data key="d10">primary</data>
       <data key="d11">['4', '3']</data>
       <data key="d18">25 mph</data>
-      <data key="d12">['Park Avenue', 'East 57th Street']</data>
+      <data key="d12">['East 57th Street', 'Park Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">42.89340243949742</data>
@@ -31827,7 +31827,7 @@
       <data key="d10">primary</data>
       <data key="d11">['4', '3']</data>
       <data key="d18">25 mph</data>
-      <data key="d12">['Park Avenue', 'East 57th Street']</data>
+      <data key="d12">['East 57th Street', 'Park Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">42.89340243949742</data>
@@ -33937,7 +33937,7 @@
     </edge>
     <edge source="10165986972" target="1291420903" id="0">
       <data key="d9">[113944512, 380995050, 380995250]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">121.67993212760202</data>
@@ -36252,7 +36252,7 @@
     </edge>
     <edge source="10166509651" target="42456598" id="0">
       <data key="d9">[1115153280, 671208357]</data>
-      <data key="d10">['primary', 'residential']</data>
+      <data key="d10">['residential', 'primary']</data>
       <data key="d11">3</data>
       <data key="d18">25 mph</data>
       <data key="d12">['Park Avenue', 'East 58th Street']</data>
@@ -38277,7 +38277,7 @@
     <edge source="10168381345" target="8288270375" id="0">
       <data key="d9">[1040888764, 505317783]</data>
       <data key="d10">residential</data>
-      <data key="d11">['2', '1']</data>
+      <data key="d11">['1', '2']</data>
       <data key="d12">West 39th Street</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -41476,10 +41476,10 @@
     </edge>
     <edge source="10169532533" target="10169532534" id="0">
       <data key="d9">[542258060, 1049920716]</data>
-      <data key="d10">['residential', 'secondary']</data>
+      <data key="d10">['secondary', 'residential']</data>
       <data key="d11">3</data>
       <data key="d18">25 mph</data>
-      <data key="d12">['7th Avenue', 'West 40th Street']</data>
+      <data key="d12">['West 40th Street', '7th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">19.41692412303182</data>
@@ -41522,8 +41522,8 @@
     </edge>
     <edge source="10169532534" target="10169532533" id="0">
       <data key="d9">[1049920716, 542258060]</data>
-      <data key="d10">['residential', 'secondary']</data>
-      <data key="d12">['7th Avenue', 'West 40th Street']</data>
+      <data key="d10">['secondary', 'residential']</data>
+      <data key="d12">['West 40th Street', '7th Avenue']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">19.41692412303182</data>
@@ -42938,7 +42938,7 @@
     </edge>
     <edge source="10169532645" target="6593520161" id="0">
       <data key="d9">[901619669, 901619668, 1248950797]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">21.62596275002445</data>
@@ -44322,7 +44322,7 @@
     </edge>
     <edge source="10170668456" target="2165157811" id="0">
       <data key="d9">[380995049, 805577852, 113944509, 113944510]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">87.83859393977527</data>
@@ -47765,7 +47765,7 @@
     </edge>
     <edge source="10172901903" target="10172901891" id="0">
       <data key="d9">[1207800376, 1121915656, 1207800614, 1527376231]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">64.61338431750576</data>
@@ -52057,7 +52057,7 @@
     </edge>
     <edge source="10173490607" target="14362496027" id="0">
       <data key="d9">[901619664, 113722991, 901619663]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">8.870992698000308</data>
@@ -52092,7 +52092,7 @@
     </edge>
     <edge source="10173679651" target="1289222435" id="0">
       <data key="d9">[1454930232, 901619660, 901619662]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">19.699763312466565</data>
@@ -52413,7 +52413,7 @@
     </edge>
     <edge source="10222376006" target="4770624011" id="0">
       <data key="d9">[513706130, 1117680727]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.225353617703568</data>
@@ -52517,7 +52517,7 @@
     </edge>
     <edge source="10222417536" target="2639786957" id="0">
       <data key="d9">[1117680746, 1117680749]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">40.13455556179773</data>
@@ -52688,7 +52688,7 @@
     </edge>
     <edge source="10224024760" target="10224024763" id="0">
       <data key="d9">[1117866984, 1117866985, 1117866983]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">2.470586978538643</data>
@@ -52714,7 +52714,7 @@
     </edge>
     <edge source="10224024763" target="10224024760" id="0">
       <data key="d9">[1117866984, 1117866985, 1117866983]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">2.470586978538643</data>
@@ -53172,7 +53172,7 @@
     </edge>
     <edge source="10258510433" target="3451315855" id="0">
       <data key="d9">[511809752, 1121582583]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">6.539306377704502</data>
@@ -53199,7 +53199,7 @@
     </edge>
     <edge source="10258510444" target="4769084853" id="0">
       <data key="d9">[511809753, 1121582588]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">8.246619416291981</data>
@@ -53576,7 +53576,7 @@
     </edge>
     <edge source="10258552885" target="3262342855" id="0">
       <data key="d9">[511809808, 1121582631]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">7.528008579624522</data>
@@ -53647,7 +53647,7 @@
     </edge>
     <edge source="10258552901" target="3451199238" id="0">
       <data key="d9">[1121582638, 511809806]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">8.568428075495646</data>
@@ -53665,7 +53665,7 @@
     </edge>
     <edge source="10261389139" target="4144668740" id="0">
       <data key="d9">[1121932344, 511809780]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">7.374267626251999</data>
@@ -53700,7 +53700,7 @@
     </edge>
     <edge source="10261389146" target="4144668741" id="0">
       <data key="d9">[1121932348, 511809781]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">5.9997480515682575</data>
@@ -53753,7 +53753,7 @@
     </edge>
     <edge source="10261389156" target="3262342856" id="0">
       <data key="d9">[1121932353, 511809754]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">7.747090343339874</data>
@@ -53779,7 +53779,7 @@
     </edge>
     <edge source="10261389164" target="4144668739" id="0">
       <data key="d9">[511809811, 1121932359]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">7.779509733479162</data>
@@ -53806,7 +53806,7 @@
     </edge>
     <edge source="10261412712" target="4769084854" id="0">
       <data key="d9">[1121932368, 511809813]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.459265242052304</data>
@@ -54067,7 +54067,7 @@
     </edge>
     <edge source="10268944164" target="5020832943" id="0">
       <data key="d9">[1122816784, 513706145, 1122816775]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">19.638326600674468</data>
@@ -54103,7 +54103,7 @@
     </edge>
     <edge source="10268944167" target="5020832935" id="0">
       <data key="d9">[1122816785, 1122816787, 513706143]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">18.54933815745312</data>
@@ -54164,7 +54164,7 @@
     </edge>
     <edge source="10268944189" target="5020832931" id="0">
       <data key="d9">[513706142, 1122816796, 1122816798]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">19.681180830736512</data>
@@ -54218,7 +54218,7 @@
     </edge>
     <edge source="10268955410" target="5020832920" id="0">
       <data key="d9">[1122816808, 513706137, 1122816813]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">16.147947689779198</data>
@@ -54384,7 +54384,7 @@
     </edge>
     <edge source="10268955529" target="5020832939" id="0">
       <data key="d9">[1122816848, 513706144, 1122816790]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">18.36173110815258</data>
@@ -54974,7 +54974,7 @@
     </edge>
     <edge source="11066102535" target="6814933408" id="0">
       <data key="d9">[727185225, 727185226, 727185227]</data>
-      <data key="d10">['footway', 'corridor']</data>
+      <data key="d10">['corridor', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">25.776939964240917</data>
@@ -55209,7 +55209,7 @@
     </edge>
     <edge source="11198923675" target="13918449478" id="0">
       <data key="d9">[1527339777, 1527339778, 1527339779]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">64.04330745840367</data>
@@ -55719,7 +55719,7 @@
     <edge source="11294629839" target="3977886857" id="0">
       <data key="d9">[420906752, 421850830]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['2', '5']</data>
+      <data key="d11">['5', '2']</data>
       <data key="d18">25 mph</data>
       <data key="d12">Madison Avenue</data>
       <data key="d13">False</data>
@@ -57509,7 +57509,7 @@
     </edge>
     <edge source="11299027253" target="6814933412" id="0">
       <data key="d9">[727185229, 727185230, 727185231]</data>
-      <data key="d10">['footway', 'corridor']</data>
+      <data key="d10">['corridor', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">27.541422032813013</data>
@@ -58218,7 +58218,7 @@
     </edge>
     <edge source="11351477578" target="11351477587" id="0">
       <data key="d9">[1223826274, 1223826275, 1223826278, 1223826280, 1223826281, 1223826269, 1223826271]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">34.84970077903469</data>
@@ -58243,7 +58243,7 @@
     </edge>
     <edge source="11351477579" target="11351477590" id="0">
       <data key="d9">[1223826272, 1223826273, 1223826276, 1223826277, 1223826279, 1223826282, 1223826270]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">35.80862333492126</data>
@@ -58260,7 +58260,7 @@
     </edge>
     <edge source="11351477587" target="11351477599" id="0">
       <data key="d9">[1223826288, 1223826281, 1223826286]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">9.831647455977958</data>
@@ -58270,7 +58270,7 @@
     </edge>
     <edge source="11351477587" target="11351477578" id="0">
       <data key="d9">[1223826274, 1223826275, 1223826278, 1223826280, 1223826281, 1223826269, 1223826271]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">34.84970077903469</data>
@@ -58287,7 +58287,7 @@
     </edge>
     <edge source="11351477590" target="11351477599" id="0">
       <data key="d9">[1223826288, 1223826282, 1223826287]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">9.811061337167338</data>
@@ -58297,7 +58297,7 @@
     </edge>
     <edge source="11351477590" target="11351477579" id="0">
       <data key="d9">[1223826272, 1223826273, 1223826276, 1223826277, 1223826279, 1223826282, 1223826270]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">35.80862333492126</data>
@@ -58322,7 +58322,7 @@
     </edge>
     <edge source="11351477592" target="11351477599" id="0">
       <data key="d9">[1223826289, 1223826284, 1223826285]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">8.431556001491412</data>
@@ -58331,7 +58331,7 @@
     </edge>
     <edge source="11351477599" target="11351477587" id="0">
       <data key="d9">[1223826288, 1223826281, 1223826286]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">9.831647455977958</data>
@@ -58341,7 +58341,7 @@
     </edge>
     <edge source="11351477599" target="11351477590" id="0">
       <data key="d9">[1223826288, 1223826282, 1223826287]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">9.81106133716734</data>
@@ -58351,7 +58351,7 @@
     </edge>
     <edge source="11351477599" target="11351477592" id="0">
       <data key="d9">[1223826289, 1223826284, 1223826285]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">8.43155600149141</data>
@@ -58407,7 +58407,7 @@
     </edge>
     <edge source="11351477606" target="11351477609" id="0">
       <data key="d9">[1223826266, 1223826291, 1223826294]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -58417,7 +58417,7 @@
     </edge>
     <edge source="11351477606" target="11351477610" id="0">
       <data key="d9">[1223826295, 1223826292, 1223826263]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58436,7 +58436,7 @@
     </edge>
     <edge source="11351477607" target="11351477608" id="0">
       <data key="d9">[1223826265, 1223826291, 1223826294]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58446,7 +58446,7 @@
     </edge>
     <edge source="11351477607" target="11351477611" id="0">
       <data key="d9">[1223826264, 1223826296, 1223826293]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58474,7 +58474,7 @@
     </edge>
     <edge source="11351477608" target="11351477607" id="0">
       <data key="d9">[1223826265, 1223826291, 1223826294]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58493,7 +58493,7 @@
     </edge>
     <edge source="11351477609" target="11351477606" id="0">
       <data key="d9">[1223826266, 1223826291, 1223826294]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -58531,7 +58531,7 @@
     </edge>
     <edge source="11351477610" target="11351477606" id="0">
       <data key="d9">[1223826292, 1223826263, 1223826295]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58559,7 +58559,7 @@
     </edge>
     <edge source="11351477611" target="11351477607" id="0">
       <data key="d9">[1223826296, 1223826264, 1223826293]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -58613,7 +58613,7 @@
     </edge>
     <edge source="11351477616" target="11351474195" id="0">
       <data key="d9">[1223826298, 1223826259]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -58643,7 +58643,7 @@
     </edge>
     <edge source="11351477617" target="11351474203" id="0">
       <data key="d9">[1223826299, 1223826261]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d20">yes</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -58833,7 +58833,7 @@
     </edge>
     <edge source="11352566839" target="11352566837" id="0">
       <data key="d9">[1223951849, 1223951847]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">49.977430220512</data>
@@ -58859,7 +58859,7 @@
     </edge>
     <edge source="11352566840" target="11352566835" id="0">
       <data key="d9">[1223951850, 1223951846]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">49.96113170010642</data>
@@ -58877,7 +58877,7 @@
     </edge>
     <edge source="11352566841" target="11352566831" id="0">
       <data key="d9">[1223951848, 1223951852, 1223951844]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">52.35756809203458</data>
@@ -58887,7 +58887,7 @@
     </edge>
     <edge source="11352566841" target="11352566833" id="0">
       <data key="d9">[1223951851, 1223951845]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">49.939947737187936</data>
@@ -59343,7 +59343,7 @@
     </edge>
     <edge source="11398564029" target="11398564024" id="1">
       <data key="d9">[1229121161, 1229121162, 1229121164]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">29.553865469129967</data>
@@ -59874,7 +59874,7 @@
     </edge>
     <edge source="11507273137" target="4676428141" id="0">
       <data key="d9">[473560424, 1238738085, 380991637, 473560423]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">35.59752603107018</data>
@@ -60340,7 +60340,7 @@
     </edge>
     <edge source="11509720148" target="11509720158" id="0">
       <data key="d9">[1238970721, 1238970722, 1238970729]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.110606954567594</data>
@@ -60399,7 +60399,7 @@
     </edge>
     <edge source="11509720158" target="11509720148" id="0">
       <data key="d9">[1238970729, 1238970722, 1238970721]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.110606954567594</data>
@@ -60450,7 +60450,7 @@
     </edge>
     <edge source="11509720166" target="11509720171" id="0">
       <data key="d9">[1238970728, 1238970729, 1238970727]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.464512310115323</data>
@@ -60468,7 +60468,7 @@
     </edge>
     <edge source="11509720171" target="11509720166" id="0">
       <data key="d9">[1238970728, 1238970729, 1238970727]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">11.464512310115323</data>
@@ -60719,7 +60719,7 @@
     </edge>
     <edge source="11509789214" target="7581084586" id="0">
       <data key="d9">[1238985017, 1238985018, 1238985019]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">13.815811908169607</data>
@@ -60789,7 +60789,7 @@
     </edge>
     <edge source="11513000330" target="11513000329" id="0">
       <data key="d9">[1020674667, 1239280973]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">7.888042000918591</data>
@@ -60815,7 +60815,7 @@
     </edge>
     <edge source="11513000392" target="11513000439" id="0">
       <data key="d9">[1239281009, 1239280989, 1239280990]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">12.477248943994288</data>
@@ -60842,7 +60842,7 @@
     </edge>
     <edge source="11513000424" target="11513000429" id="0">
       <data key="d9">[1239281000, 1239281001, 1239280998]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">12.67432085676608</data>
@@ -60876,7 +60876,7 @@
     </edge>
     <edge source="11513000429" target="11513000424" id="0">
       <data key="d9">[1239281000, 1239281001, 1239280998]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">12.674320856766082</data>
@@ -60952,7 +60952,7 @@
     </edge>
     <edge source="11513000434" target="11513000435" id="0">
       <data key="d9">[1239281008, 1239281006, 1239281007]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">12.565631819361151</data>
@@ -60979,7 +60979,7 @@
     </edge>
     <edge source="11513000435" target="11513000434" id="0">
       <data key="d9">[1239281008, 1239281006, 1239281007]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">12.565631819361151</data>
@@ -61005,7 +61005,7 @@
     </edge>
     <edge source="11513000439" target="11513000392" id="0">
       <data key="d9">[1239281009, 1239280989, 1239280990]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">12.477248943994288</data>
@@ -61040,7 +61040,7 @@
     </edge>
     <edge source="11513122954" target="7581456045" id="0">
       <data key="d9">[1239290245, 1239290246]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">8.332604031009145</data>
@@ -61483,7 +61483,7 @@
     </edge>
     <edge source="11729293069" target="11729293156" id="0">
       <data key="d9">[1413072288, 1262390665, 1262390663]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">9.69495126779759</data>
@@ -61566,7 +61566,7 @@
     </edge>
     <edge source="11729293156" target="11729293069" id="0">
       <data key="d9">[1413072288, 1262390665, 1262390663]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">9.69495126779759</data>
@@ -61591,7 +61591,7 @@
     </edge>
     <edge source="11729293157" target="11729293522" id="0">
       <data key="d9">[1262390684, 1262390685, 1262390686]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">6.103729073302972</data>
@@ -61608,7 +61608,7 @@
     </edge>
     <edge source="11729293162" target="11729293523" id="0">
       <data key="d9">[1262390688, 1262390668, 1262390687]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">6.395242912445865</data>
@@ -61649,7 +61649,7 @@
     </edge>
     <edge source="11729293519" target="11729293524" id="0">
       <data key="d9">[1262390707, 1262390708, 1262390709]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">6.245309271707207</data>
@@ -61674,7 +61674,7 @@
     </edge>
     <edge source="11729293522" target="11729293157" id="0">
       <data key="d9">[1262390684, 1262390685, 1262390686]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">6.103729073302972</data>
@@ -61699,7 +61699,7 @@
     </edge>
     <edge source="11729293523" target="11729293162" id="0">
       <data key="d9">[1262390688, 1262390668, 1262390687]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">6.395242912445865</data>
@@ -61732,7 +61732,7 @@
     </edge>
     <edge source="11729293524" target="11729293519" id="0">
       <data key="d9">[1262390707, 1262390708, 1262390709]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">6.245309271707207</data>
@@ -61891,7 +61891,7 @@
     </edge>
     <edge source="11954804564" target="11954826115" id="0">
       <data key="d9">[1289233806, 1289233797, 1289233798, 1289233799]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">27.14309953726029</data>
@@ -61925,7 +61925,7 @@
     </edge>
     <edge source="11954826075" target="11954826116" id="0">
       <data key="d9">[1289233800, 1289233801, 1289233803, 1289233805]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">33.3248775493465</data>
@@ -63168,7 +63168,7 @@
     </edge>
     <edge source="12502528692" target="12502528687" id="0">
       <data key="d9">[1351406293, 1351406295]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">5.387101226768474</data>
@@ -63177,7 +63177,7 @@
     </edge>
     <edge source="12502528692" target="12502528697" id="0">
       <data key="d9">[1351406304, 1351406295]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">4.134312717983651</data>
@@ -63202,7 +63202,7 @@
     </edge>
     <edge source="12502528693" target="12502528698" id="0">
       <data key="d9">[1351406296, 1351406303]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">4.083164031946889</data>
@@ -63227,7 +63227,7 @@
     </edge>
     <edge source="12502528694" target="12502528699" id="0">
       <data key="d9">[1351406297, 1351406302]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">4.041767620337073</data>
@@ -63252,7 +63252,7 @@
     </edge>
     <edge source="12502528695" target="12502528700" id="0">
       <data key="d9">[1351406298, 1351406301]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">3.994648578501671</data>
@@ -63277,7 +63277,7 @@
     </edge>
     <edge source="12502528696" target="12502907201" id="0">
       <data key="d9">[1351406299, 1351406300]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">3.947557202020869</data>
@@ -63452,7 +63452,7 @@
     </edge>
     <edge source="12502907208" target="12502907280" id="0">
       <data key="d9">[1351406312, 1351406313, 1351406314]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">19.52346866110183</data>
@@ -63485,7 +63485,7 @@
     </edge>
     <edge source="12502907209" target="12502907277" id="0">
       <data key="d9">[1351406316, 1351406310, 1351406311]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">13.291937537216603</data>
@@ -63511,7 +63511,7 @@
     </edge>
     <edge source="12502907210" target="12502907214" id="0">
       <data key="d9">[1351406306, 1351406308, 1351406314]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">5.387129780002039</data>
@@ -63571,7 +63571,7 @@
     </edge>
     <edge source="12502907214" target="12502907210" id="0">
       <data key="d9">[1351406314, 1351406308, 1351406306]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">5.387129780002039</data>
@@ -63638,7 +63638,7 @@
     </edge>
     <edge source="12502907277" target="12502907209" id="0">
       <data key="d9">[1351406316, 1351406310, 1351406311]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">13.291937537216603</data>
@@ -63665,7 +63665,7 @@
     </edge>
     <edge source="12502907280" target="12502907208" id="0">
       <data key="d9">[1351406312, 1351406313, 1351406314]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">19.523468661101834</data>
@@ -63920,7 +63920,7 @@
     </edge>
     <edge source="12565967139" target="12565967136" id="0">
       <data key="d9">[1357833916, 1357833917]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">61.678977089837424</data>
@@ -63929,7 +63929,7 @@
     </edge>
     <edge source="12565967139" target="12565967141" id="0">
       <data key="d9">[1357833918, 1357833919]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">65.19404205015866</data>
@@ -64023,7 +64023,7 @@
     </edge>
     <edge source="12673751232" target="7581054284" id="0">
       <data key="d9">[1554794896, 1554794895]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">11.515773000541703</data>
@@ -67872,7 +67872,7 @@
     </edge>
     <edge source="13342733048" target="6593520163" id="0">
       <data key="d9">[1041716960, 901619654, 901619655, 901619656, 901619657, 113722982]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">42.38662971973052</data>
@@ -68817,7 +68817,7 @@
     </edge>
     <edge source="13915675559" target="13915675567" id="0">
       <data key="d9">[1526888545, 1526888549]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">54.25245224450892</data>
@@ -68826,7 +68826,7 @@
     </edge>
     <edge source="13915675559" target="13915675565" id="0">
       <data key="d9">[1526888545, 1526888547]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">13.602656113618103</data>
@@ -68835,7 +68835,7 @@
     </edge>
     <edge source="13915675559" target="13915675566" id="0">
       <data key="d9">[1526888546, 1526888548]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">63.39429256361654</data>
@@ -68861,7 +68861,7 @@
     </edge>
     <edge source="13915675565" target="13915675559" id="0">
       <data key="d9">[1526888545, 1526888547]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">13.602656113618103</data>
@@ -68887,7 +68887,7 @@
     </edge>
     <edge source="13915675566" target="13915675559" id="0">
       <data key="d9">[1526888546, 1526888548]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">63.39429256361653</data>
@@ -68912,7 +68912,7 @@
     </edge>
     <edge source="13915675567" target="13915675559" id="0">
       <data key="d9">[1526888545, 1526888549]</data>
-      <data key="d10">['steps', 'corridor']</data>
+      <data key="d10">['corridor', 'steps']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">54.25245224450892</data>
@@ -69212,7 +69212,7 @@
     </edge>
     <edge source="13918449478" target="11198923675" id="0">
       <data key="d9">[1527339777, 1527339778, 1527339779]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">64.04330745840366</data>
@@ -70163,7 +70163,7 @@
     <edge source="14053104210" target="14053118722" id="0">
       <data key="d9">[1544988040, 1544992661, 1544992663, 1544992664]</data>
       <data key="d19">permissive</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">65.01790141157716</data>
@@ -70173,7 +70173,7 @@
     <edge source="14053104210" target="14053104213" id="0">
       <data key="d9">[1544988040, 1544988043, 1544988044, 1544988045]</data>
       <data key="d19">permissive</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">15.983581241062621</data>
@@ -70233,7 +70233,7 @@
     </edge>
     <edge source="14053104213" target="14053104210" id="0">
       <data key="d9">[1544988040, 1544988043, 1544988044, 1544988045]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">15.983581241062623</data>
@@ -70292,7 +70292,7 @@
     </edge>
     <edge source="14053118722" target="14053104210" id="0">
       <data key="d9">[1544992664, 1544988040, 1544992661, 1544992663]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">65.01790141157716</data>
@@ -70829,7 +70829,7 @@
     </edge>
     <edge source="14144657682" target="7581084585" id="0">
       <data key="d9">[1554794897, 1554794892]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">9.730978848323058</data>
@@ -71019,7 +71019,7 @@
     </edge>
     <edge source="14362496010" target="1289222435" id="0">
       <data key="d9">[113722982, 1041716954, 1041716955, 1041716958, 1041716959]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">26.014061446275313</data>
@@ -71281,7 +71281,7 @@
     </edge>
     <edge source="14362496027" target="10173490607" id="0">
       <data key="d9">[901619664, 901619663, 113722991]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">8.870992698000308</data>
@@ -71493,7 +71493,7 @@
     </edge>
     <edge source="14389159008" target="5020832153" id="0">
       <data key="d9">[513706064, 1580919068]</data>
-      <data key="d10">['footway', 'steps']</data>
+      <data key="d10">['steps', 'footway']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">38.23982509585181</data>
@@ -71581,7 +71581,7 @@
       <data key="d15">6.317804694546822</data>
       <data key="d17">20.0</data>
     </edge>
-    <data key="d0">2026-11-29 19:23:55</data>
+    <data key="d0">2026-11-29 19:47:08</data>
     <data key="d1">OSMnx 2.2.0</data>
     <data key="d2">epsg:4326</data>
     <data key="d3">True</data>

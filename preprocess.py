@@ -5,7 +5,9 @@ import pandas as pd
 import geopandas as gpd
 from pathlib import Path
 from urllib.parse import urlencode
+import json
 
+#****crime*****
 def download_crime_data():
 
     # Avoid downloading data again if already saved
@@ -135,6 +137,193 @@ def normalize_crime_density(G):
                 / (max_density - min_density)
             )
 
+#****light****
+def download_lighting_data(polygon):
+
+    # Load previously downloaded data
+    if Path("data/streetlights.geojson").exists():
+        return gpd.read_file("data/streetlights.geojson")
+
+    # Retrieve streetlamps from OpenStreetMap
+    lights = ox.features_from_polygon(
+        polygon,
+        tags={"highway": "street_lamp"}
+    )
+
+    # Keep only point geometries
+    lights = lights[lights.geometry.geom_type == "Point"].copy()
+    lights = lights[["geometry"]]
+
+    # Save for future use
+    lights.to_file(
+        "data/streetlights.geojson",
+        driver="GeoJSON"
+    )
+
+    return lights
+
+def calculate_lighting_density(G, lights):
+
+    # Project streetlamp coordinates into meters
+    lights = lights.to_crs("EPSG:32618")
+
+    # Convert graph edges into geographical lines
+    edges = ox.graph_to_gdfs(G, nodes=False)
+    edges = edges.to_crs(lights.crs)
+
+    # Create a 20m buffer around each edge
+    buffers = edges.copy()
+    buffers["geometry"] = edges.geometry.buffer(20)
+
+    # Match streetlamps to nearby edges
+    matches = gpd.sjoin(
+        buffers,
+        lights[["geometry"]],
+        how="inner",
+        predicate="intersects"
+    )
+
+    # Count streetlamps for each edge
+    counts = matches.groupby(level=[0, 1, 2]).size()
+
+    # Calculate lighting density
+    for u, v, k, data in G.edges(keys=True, data=True):
+
+        count = counts.get((u, v, k), 0)
+
+        data["lighting_count"] = int(count)
+        data["lighting_density"] = (
+            count / data["effective_length"]
+        )
+
+def normalize_lighting_density(G):
+
+    densities = [
+        data["lighting_density"]
+        for u, v, k, data in G.edges(keys=True, data=True)
+    ]
+
+    min_density = min(densities)
+    max_density = max(densities)
+
+    # Normalize lighting densities to [0, 1]
+    for u, v, k, data in G.edges(keys=True, data=True):
+
+        if max_density == min_density:
+            data["lighting_score"] = 0.0
+        else:
+            data["lighting_score"] = (
+                (data["lighting_density"] - min_density)
+                / (max_density - min_density)
+            )
+
+def calculate_edge_risk(G, crime_weight=0.5, lighting_weight=0.5):
+
+    for u, v, k, data in G.edges(keys=True, data=True):
+
+        data["risk"] = (
+            crime_weight * data["crime_score"]
+            + lighting_weight * (1 - data["lighting_score"])
+        )
+
+        data["risk_cost"] = data["length"] * data["risk"]
+
+def get_route_nodes(G):
+
+    # Columbus Circle
+    start = ox.distance.nearest_nodes(
+        G, X=-73.9819, Y=40.7680
+    )
+
+    # Grand Central Terminal
+    end = ox.distance.nearest_nodes(
+        G, X=-73.9772, Y=40.7527
+    )
+
+    return int(start), int(end)
+
+def calculate_references(G, start, end):
+
+    # Minimum possible walking distance
+    D_min = nx.shortest_path_length(
+        G, start, end, weight="length"
+    )
+
+    # Minimum possible accumulated risk
+    R_min = nx.shortest_path_length(
+        G, start, end, weight="risk_cost"
+    )
+
+    if D_min <= 0 or R_min <= 0:
+        raise ValueError("Invalid normalization references")
+
+    return float(D_min), float(R_min)
+
+def calculate_edge_costs(G, D_min, R_min,
+                         alpha=0.5, beta=0.5):
+
+    for u, v, k, data in G.edges(keys=True, data=True):
+
+        data["cost"] = (
+            alpha * data["length"] / D_min
+            + beta * data["risk_cost"] / R_min
+        )
+
+def convert_to_digraph(G):
+
+    return ox.convert.to_digraph(G, weight="cost")
+
+def save_processed_graph(G, start, end, D_min, R_min):
+
+    # Create a clean DiGraph
+    H = nx.DiGraph()
+
+    # Retain node IDs and coordinates
+    for node, data in G.nodes(data=True):
+        H.add_node(
+            int(node),
+            x=float(data["x"]),
+            y=float(data["y"])
+        )
+
+    # Retain only numerical edge attributes
+    attributes = [
+        "length",
+        "effective_length",
+        "crime_count",
+        "crime_density",
+        "crime_score",
+        "lighting_count",
+        "lighting_density",
+        "lighting_score",
+        "risk",
+        "risk_cost",
+        "cost"
+    ]
+
+    for u, v, data in G.edges(data=True):
+        H.add_edge(int(u), int(v), **{
+            attr: float(data[attr])
+            for attr in attributes
+        })
+
+    # Save H, NOT G
+    nx.write_graphml(H, "data/midtown_processed.graphml")
+
+    metadata = {
+        "start": start,
+        "end": end,
+        "D_min": D_min,
+        "R_min": R_min,
+        "alpha": 0.5,
+        "beta": 0.5,
+        "crime_weight": 0.5,
+        "lighting_weight": 0.5
+    }
+
+    with open("data/route_metadata.json", "w") as f:
+        json.dump(metadata, f, indent=4)
+
 # Define the boundaries of our Midtown study region
 polygon = Polygon([
     (-73.986, 40.770),  # Northwest
@@ -191,4 +380,72 @@ print(pd.Series(scores).describe())
 # Save intermediate graph with crime attributes
 ox.save_graphml(G, "data/midtown_crime.graphml")
 
+# --- Street lighting preprocessing ---
 
+lights = download_lighting_data(polygon)
+
+print("\nNumber of streetlamps:", len(lights))
+
+calculate_lighting_density(G, lights)
+normalize_lighting_density(G)
+
+scores = [
+    data["lighting_score"]
+    for u, v, k, data in G.edges(keys=True, data=True)
+]
+
+covered = sum(
+    data["lighting_count"] > 0
+    for u, v, k, data in G.edges(keys=True, data=True)
+)
+
+print("\nLighting score statistics:")
+print(pd.Series(scores).describe())
+
+print("Edges with mapped streetlamps:", covered)
+print("Edges without mapped streetlamps:",
+      G.number_of_edges() - covered)
+
+print("Lighting coverage:",
+      round(100 * covered / G.number_of_edges(), 2), "%")
+
+# Save intermediate graph
+ox.save_graphml(G, "data/midtown_safety.graphml")
+
+# --- Combined edge risk ---
+calculate_edge_risk(G)
+
+# --- Start and destination ---
+start, end = get_route_nodes(G)
+
+print("\nStart node:", start)
+print("End node:", end)
+
+# --- Normalization references ---
+D_min, R_min = calculate_references(G, start, end)
+
+print("\nMinimum distance:", D_min)
+print("Minimum accumulated risk:", R_min)
+
+# --- Combined edge costs ---
+calculate_edge_costs(G, D_min, R_min)
+
+# --- Convert to DiGraph ---
+G_final = convert_to_digraph(G)
+
+print("\nOriginal edges:", G.number_of_edges())
+print("Final edges:", G_final.number_of_edges())
+print("Final nodes:", G_final.number_of_nodes())
+
+# --- Save processed graph ---
+save_processed_graph(G_final, start, end, D_min, R_min)
+
+# --- Verify optimal cost ---
+optimal_cost = nx.shortest_path_length(
+    G_final, start, end, weight="cost"
+)
+
+print("\nOptimal combined cost:", optimal_cost)
+print("Optimal fitness:", 1 / (1 + optimal_cost))
+
+print("\nPreprocessing complete!")
