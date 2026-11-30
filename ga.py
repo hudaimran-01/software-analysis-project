@@ -4,21 +4,16 @@ Core genetic algorithm for safe walking routes
 A chromosome is a list of node IDs from START to END, where each consecutive
 pair of nodes is connected by an edge in the graph.
 
-The graph is expected to be a NetworkX DiGraph whose edges have:
+The graph comes from graph_utils.load_graph(): a NetworkX DiGraph with
+integer node IDs, where each edge has
     G[u][v]["length"]  distance in meters
     G[u][v]["risk"]    safety risk in [0, 1] (higher = more dangerous)
 
-Until preprocessing is finished, load_graph() turns the current
-data/midtown.graphml into a DiGraph and fills in TEMPORARY random risk
-values so the GA can be tested.
-
 Genetic operators (crossover, mutate, is_valid, remove_cycles) live in
-operators.py (Member 3). If that file does not exist yet, simple placeholder
-versions at the bottom of this file are used instead.
+operators.py.
 """
 
 import json
-import math
 import random
 
 import networkx as nx
@@ -51,45 +46,6 @@ def load_params(path="config.json"):
     except FileNotFoundError:
         pass
     return params
-
-
-
-# Graph loading  
-
-def load_graph(path="data/midtown.graphml", temp_risk_seed=None):
-    """
-    Load the graph as a DiGraph with numeric "length" and "risk" on every edge.
-
-    - Parallel edges: keeps the shortest one between each pair of nodes.
-      (Final version from preprocessing should keep the lowest combined cost.)
-    - If edges have no "risk" yet, assigns temporary random risk in [0, 1].
-      Pass temp_risk_seed to make these temporary values repeatable.
-    """
-    raw = nx.read_graphml(path)
-    G = nx.DiGraph()
-    G.add_nodes_from(raw.nodes(data=True))
-
-    for u, v, data in raw.edges(data=True):
-        length = float(data["length"])
-        risk = float(data["risk"]) if "risk" in data else None
-        if not G.has_edge(u, v) or length < G[u][v]["length"]:
-            G.add_edge(u, v, length=length, risk=risk)
-
-    if any(d["risk"] is None for _, _, d in G.edges(data=True)):
-        rng = random.Random(temp_risk_seed)
-        for u, v, d in G.edges(data=True):
-            if d["risk"] is None:
-                d["risk"] = rng.random()
-
-    return G
-
-
-def nearest_node(G, lat, lon):
-    """Return the node closest to (lat, lon). Nodes store x = lon, y = lat."""
-    def dist(n):
-        x, y = float(G.nodes[n]["x"]), float(G.nodes[n]["y"])
-        return math.hypot((x - lon) * math.cos(math.radians(lat)), y - lat)
-    return min(G.nodes, key=dist)
 
 
 
@@ -203,7 +159,7 @@ def run_ga(G, start, end, params, seed, ref=None):
         history: list of {"generation", "best", "mean"} per generation
         evaluations: number of fitness evaluations (for random-search budget)
     """
-    ops = _load_operators()
+    import operators as ops   # imported here because operators.py imports ga
     rng = random.Random(seed)
     ref = ref or reference_values(G, start, end)
     select = SELECTION[params["selection"]]
@@ -271,68 +227,14 @@ def run_ga(G, start, end, params, seed, ref=None):
     }
 
 
-# ---------------------------------------------------------------------------
-# This is temporary part for testing purposes only
-# ---------------------------------------------------------------------------
-
-def _load_operators():
-    try:
-        import operators as ops   # Member 3's file (imported here to avoid circular imports)
-        needed = ("crossover", "mutate", "is_valid", "remove_cycles")
-        if all(hasattr(ops, n) for n in needed):
-            return ops
-    except ImportError:
-        pass
-    return _PlaceholderOperators
-
-
-class _PlaceholderOperators:
-    """TEMPORARY stand-ins so ga.py can be tested before operators.py exists."""
-
-    @staticmethod
-    def crossover(p1, p2, rng):
-        common = list(set(p1[1:-1]) & set(p2[1:-1]))
-        if not common:
-            return list(p1), list(p2)
-        node = rng.choice(common)
-        i, j = p1.index(node), p2.index(node)
-        return p1[:i] + p2[j:], p2[:j] + p1[i:]
-
-    @staticmethod
-    def mutate(path, G, rng):
-        if len(path) < 3:
-            return list(path)
-        i, j = sorted(rng.sample(range(len(path)), 2))
-        middle = random_path(G, path[i], path[j], rng)
-        return path[:i] + middle + path[j + 1:]
-
-    @staticmethod
-    def remove_cycles(path):
-        out, seen = [], {}
-        for node in path:
-            if node in seen:
-                out = out[:seen[node] + 1]
-                seen = {n: k for k, n in enumerate(out)}
-            else:
-                seen[node] = len(out)
-                out.append(node)
-        return out
-
-    @staticmethod
-    def is_valid(path, G, start, end):
-        return (len(path) >= 2 and path[0] == start and path[-1] == end
-                and all(G.has_edge(u, v) for u, v in zip(path, path[1:])))
-
-
-
-
 if __name__ == "__main__":
     import time
 
+    from graph_utils import load_graph
+
     params = load_params()
-    G = load_graph(temp_risk_seed=0)
-    start = params.get("start") or nearest_node(G, 40.7530, -73.9970)   # ~34th St & 9th Ave
-    end = params.get("end") or nearest_node(G, 40.7617, -73.9668)       # ~59th St & 3rd Ave
+    G, metadata = load_graph()
+    start, end = metadata["start"], metadata["end"]   # Columbus Circle to Grand Central
     print(f"Graph: {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     print(f"Start {start}  End {end}")
 
