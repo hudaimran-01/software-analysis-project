@@ -13,6 +13,7 @@ A genetic algorithm that finds walking routes in Midtown Manhattan by balancing 
 | `preprocess.py` | Downloads the street network and processes crime and lighting data. |
 | `ga.py` | Implements the genetic algorithm and fitness function. |
 | `experiments.py` | Runs parameter experiments and random search comparisons. |
+| 'operators.py' | Implements crossover, mutation and path validation for the genetic algorithm. |
 | `plots.py` | Generates experimental plots and route visualizations. |
 | `config.json` | Stores configurable GA parameters. |
 | `requirements.txt` | Python dependencies. |
