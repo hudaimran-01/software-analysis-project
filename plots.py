@@ -124,6 +124,30 @@ def plot_routes(paths):
     save(fig, "routes.png")
 
 
+# GA vs random search by number of routes evaluated
+def plot_random_search(history, optimum):
+    styles = {name: (f"GA, {label.lower()}", color, line)
+              for name, (label, color, line, _) in STYLE.items()}
+    styles["random"] = ("Random search", "#4a3aa7", "-.")
+
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    for name, (label, color, line) in styles.items():
+        rows = [r for r in history if r["method"] == name]
+        x = [int(r["evaluations"]) for r in rows]
+        avg = [float(r["mean"]) for r in rows]
+        std = [float(r["std"]) for r in rows]
+        ax.plot(x, avg, color=color, linestyle=line, linewidth=2, label=label)
+        ax.fill_between(x, [a - s for a, s in zip(avg, std)],
+                        [a + s for a, s in zip(avg, std)],
+                        color=color, alpha=0.12, linewidth=0)
+    ax.axhline(optimum, color=INK, linestyle=":", linewidth=1.2, label="Dijkstra optimum")
+    ax.set_ylim(bottom=0.490)
+    ax.set_xlabel("Unique route evaluations")
+    ax.set_ylabel("Best fitness so far (mean ± std)")
+    ax.legend(loc="lower right")
+    save(fig, "random_search.png")
+
+
 # make all the figures
 def main():
     with open(os.path.join(RESULTS_DIR, "best_paths.json")) as f:
@@ -132,6 +156,7 @@ def main():
     plot_convergence(read_csv("history.csv"), best["optimal_fitness"])
     plot_final_fitness(read_csv("trials.csv"), best["optimal_fitness"])
     plot_routes(best["paths"])
+    plot_random_search(read_csv("random_search_history.csv"), best["optimal_fitness"])
 
 
 if __name__ == "__main__":
