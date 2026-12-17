@@ -15,7 +15,7 @@ operators.py.
 
 import json
 import random
-
+import time
 import networkx as nx
 
 
@@ -175,7 +175,16 @@ def run_ga(G, start, end, params, seed, ref=None):
             evaluations += 1
         return cache[key]
 
-    pop = initial_population(G, start, end, params, rng)
+    start_time = time.perf_counter()
+
+    pop = initial_population(
+        G, start, end, params, rng
+    )
+
+    initialization_time = time.perf_counter() - start_time
+
+    print(f"Initial population generation: {initialization_time:.4f} seconds")
+    
     history = []
     best_path, best_fit = None, -1.0
 
